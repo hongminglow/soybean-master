@@ -1,3 +1,4 @@
+<!-- ADMIN PORTAL EXPERIMENT LAB -->
 <div align="center">
 	<img src="./public/favicon.svg" width="160" />
 	<h1>SoybeanAdmin</h1>
