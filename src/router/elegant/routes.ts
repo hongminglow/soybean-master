@@ -74,5 +74,15 @@ export const generatedRoutes: GeneratedRoute[] = [
       constant: true,
       hideInMenu: true
     }
+  },
+  {
+    name: 'report',
+    path: '/report',
+    component: 'layout.base$view.report',
+    meta: {
+      title: 'report',
+      i18nKey: 'route.report',
+       icon: 'lsicon:report-outline',
+    }
   }
 ];
